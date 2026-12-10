@@ -397,6 +397,7 @@ making sure that you maintain a proper JSON format.
 			{
 				"propertyName": "Primary key constraint name",
 				"propertyKeyword": "primaryKeyConstraintName",
+				"enableForReference": true,
 				"propertyType": "text",
 				"dependency": {
 					"key": "primaryKey",
@@ -490,6 +491,7 @@ making sure that you maintain a proper JSON format.
 			{
 				"propertyName": "Unique key constraint name",
 				"propertyKeyword": "uniqueKeyConstraintName",
+				"enableForReference": true,
 				"propertyType": "text",
 				"dependency": {
 					"key": "unique",
@@ -864,6 +866,7 @@ making sure that you maintain a proper JSON format.
 			{
 				"propertyName": "Primary key constraint name",
 				"propertyKeyword": "primaryKeyConstraintName",
+				"enableForReference": true,
 				"propertyType": "text",
 				"dependency": {
 					"key": "primaryKey",
@@ -957,6 +960,7 @@ making sure that you maintain a proper JSON format.
 			{
 				"propertyName": "Unique key constraint name",
 				"propertyKeyword": "uniqueKeyConstraintName",
+				"enableForReference": true,
 				"propertyType": "text",
 				"dependency": {
 					"key": "unique",
@@ -1261,6 +1265,7 @@ making sure that you maintain a proper JSON format.
 			{
 				"propertyName": "Primary key constraint name",
 				"propertyKeyword": "primaryKeyConstraintName",
+				"enableForReference": true,
 				"propertyType": "text",
 				"dependency": {
 					"key": "primaryKey",
@@ -1354,6 +1359,7 @@ making sure that you maintain a proper JSON format.
 			{
 				"propertyName": "Unique key constraint name",
 				"propertyKeyword": "uniqueKeyConstraintName",
+				"enableForReference": true,
 				"propertyType": "text",
 				"dependency": {
 					"key": "unique",
@@ -1676,6 +1682,7 @@ making sure that you maintain a proper JSON format.
 			{
 				"propertyName": "Primary key constraint name",
 				"propertyKeyword": "primaryKeyConstraintName",
+				"enableForReference": true,
 				"propertyType": "text",
 				"dependency": {
 					"key": "primaryKey",
@@ -1769,6 +1776,7 @@ making sure that you maintain a proper JSON format.
 			{
 				"propertyName": "Unique key constraint name",
 				"propertyKeyword": "uniqueKeyConstraintName",
+				"enableForReference": true,
 				"propertyType": "text",
 				"dependency": {
 					"key": "unique",
@@ -2087,6 +2095,7 @@ making sure that you maintain a proper JSON format.
 			{
 				"propertyName": "Primary key constraint name",
 				"propertyKeyword": "primaryKeyConstraintName",
+				"enableForReference": true,
 				"propertyType": "text",
 				"dependency": {
 					"key": "primaryKey",
@@ -2180,6 +2189,7 @@ making sure that you maintain a proper JSON format.
 			{
 				"propertyName": "Unique key constraint name",
 				"propertyKeyword": "uniqueKeyConstraintName",
+				"enableForReference": true,
 				"propertyType": "text",
 				"dependency": {
 					"key": "unique",
@@ -2552,6 +2562,7 @@ making sure that you maintain a proper JSON format.
 			{
 				"propertyName": "Primary key constraint name",
 				"propertyKeyword": "primaryKeyConstraintName",
+				"enableForReference": true,
 				"propertyType": "text",
 				"dependency": {
 					"key": "primaryKey",
@@ -2645,6 +2656,7 @@ making sure that you maintain a proper JSON format.
 			{
 				"propertyName": "Unique key constraint name",
 				"propertyKeyword": "uniqueKeyConstraintName",
+				"enableForReference": true,
 				"propertyType": "text",
 				"dependency": {
 					"key": "unique",
@@ -3608,6 +3620,7 @@ making sure that you maintain a proper JSON format.
 			{
 				"propertyName": "Primary key constraint name",
 				"propertyKeyword": "primaryKeyConstraintName",
+				"enableForReference": true,
 				"propertyType": "text",
 				"dependency": {
 					"key": "primaryKey",
@@ -3680,6 +3693,7 @@ making sure that you maintain a proper JSON format.
 			{
 				"propertyName": "Unique key constraint name",
 				"propertyKeyword": "uniqueKeyConstraintName",
+				"enableForReference": true,
 				"propertyType": "text",
 				"dependency": {
 					"key": "unique",
