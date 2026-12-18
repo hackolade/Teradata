@@ -36,6 +36,14 @@
 {
 	"modify": {
 		"field": [
+			[
+				"removeProperties",
+				{
+					"key": "mode",
+					"value": ["byteint", "smallint", "int", "bigint"]
+				},
+				["precision"]
+			],
 			{
 				"from": {
 					"childType": "char",
